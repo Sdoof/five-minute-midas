@@ -107,7 +107,7 @@ tornado==6.1
 tqdm==4.54.1
 traitlets==5.0.5
 tzlocal==2.1
-urllib3==1.26.2
+urllib3==2.6.3
 validators==0.18.1
 waitress==1.4.4
 watchdog==1.0.1
